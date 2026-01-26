@@ -19,25 +19,32 @@ import Badge from '~/components/ui/Badge';
 
 export default function AboutPage() {
   const skills = [
-    { name: 'React/Next.js', level: 95, color: 'var(--neon-cyan)' },
-    { name: 'TypeScript', level: 90, color: 'var(--neon-blue)' },
-    { name: 'Node.js', level: 85, color: 'var(--neon-green)' },
-    { name: 'Python', level: 80, color: 'var(--neon-yellow)' },
-    { name: 'PostgreSQL', level: 85, color: 'var(--neon-pink)' },
-    { name: 'Docker', level: 75, color: 'var(--neon-orange)' },
+    { name: 'React/Next.js', level: 50, color: 'var(--neon-cyan)' },
+    { name: 'TypeScript', level: 20, color: 'var(--neon-cyan)' },
+    { name: 'Node.js', level: 30, color: 'var(--neon-green)' },
+    { name: 'Python', level: 10, color: 'var(--neon-yellow)' },
+    { name: 'PostgreSQL', level: 10, color: 'var(--neon-pink)' },
+    { name: 'Docker', level: 40, color: 'var(--neon-orange)' },
+    { name: 'Proxmox', level: 60, color: 'var(--neon-red)' },
+    { name: 'Linux', level: 30, color: 'var(--neon-purple)' },
+    { name: 'Windows', level: 80, color: 'var(--neon-blue)' },
+    { name: 'macOS', level: 80, color: 'var(--neon-white)' },
+    { name: 'iOS', level: 80, color: 'var(--neon-white)' },
+    { name: 'Android', level: 80, color: 'var(--neon-green)' },
+
   ];
 
   const achievements = [
     {
       icon: IoRibbon,
-      title: 'Full-Stack Developer',
-      description: '5+ years building web applications',
+      title: 'Hobbyist Developer',
+      description: '5+ years building web & mobile applications',
       color: 'var(--neon-cyan)'
     },
     {
       icon: IoGameController,
-      title: 'Retro Gaming Enthusiast',
-      description: 'Passionate about pixel art and 8-bit aesthetics',
+      title: 'Gaming Enthusiast',
+      description: 'Passionate about new and old games',
       color: 'var(--neon-pink)'
     },
     {
@@ -56,28 +63,22 @@ export default function AboutPage() {
 
   const timeline = [
     {
-      year: '2024',
+      year: '2025/6',
       title: 'Portfolio Website',
-      description: 'Built this retro gaming-themed portfolio with Next.js and TypeScript',
+      description: 'Building a retro gaming-themed portfolio with Next.js and TypeScript and a bit of AI',
+      type: 'project'
+    },
+    {
+      year: '2025',
+      title: 'Mobile Development',
+      description: 'Started learning mobile development with Flutter, began experimenting with GTFS data and API platforms to do with Transport',
       type: 'project'
     },
     {
       year: '2023',
-      title: 'Senior Developer',
-      description: 'Led development of multiple web applications and mentored junior developers',
-      type: 'work'
-    },
-    {
-      year: '2022',
-      title: 'Game Development',
-      description: 'Created several retro-style web games using HTML5 Canvas and JavaScript',
-      type: 'project'
-    },
-    {
-      year: '2021',
-      title: 'Full-Stack Developer',
-      description: 'Started focusing on full-stack development with React and Node.js',
-      type: 'work'
+      title: 'Built Game Website Companion',
+      description: 'Started focusing on full-stack development with React and Node.js, GrahpQL, and PostgreSQL',
+      type: 'Hobby'
     },
     {
       year: '2020',
@@ -118,9 +119,9 @@ export default function AboutPage() {
           </h1>
           
           <p className="text-xl text-[var(--text-secondary)] max-w-3xl mx-auto leading-relaxed">
-            I'm a full-stack developer with a passion for creating digital experiences 
-            that blend modern web technologies with retro gaming aesthetics. When I'm not 
-            coding, you'll find me exploring pixel art, playing classic games, or 
+            I'm a Audio Engineering Student with a passion for creating digital experiences 
+            that blend modern web technologies with retro gaming aesthetics and modern needs. When I'm not 
+            coding, you'll find me exploring new games, technology, or 
             experimenting with new frameworks and tools.
           </p>
         </motion.div>
