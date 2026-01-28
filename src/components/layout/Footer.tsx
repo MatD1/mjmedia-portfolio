@@ -16,10 +16,9 @@ const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
-    { name: 'GitHub', href: 'https://github.com', icon: IoLogoGithub },
-    { name: 'LinkedIn', href: 'https://linkedin.com', icon: IoLogoLinkedin },
-    { name: 'Twitter', href: 'https://twitter.com', icon: IoLogoTwitter },
-    { name: 'Email', href: 'mailto:contact@example.com', icon: IoMail },
+    { name: 'GitHub', href: 'https://github.com/MatD1', icon: IoLogoGithub },
+    { name: 'LinkedIn', href: 'https://linkedin.com/in/mathew-doak', icon: IoLogoLinkedin },
+    { name: 'Email', href: 'mailto:hello@matjweb.dev', icon: IoMail },
   ];
 
   const quickLinks = [
@@ -44,8 +43,8 @@ const Footer: React.FC = () => {
               <span className="pixel-text text-lg text-glow">MJ MEDIA</span>
             </motion.div>
             <p className="text-[var(--text-secondary)] text-sm leading-relaxed">
-              Building digital experiences with retro gaming aesthetics. 
-              Full-stack developer passionate about pixel art and modern web technologies.
+              Building digital experiences with gaming aesthetics. 
+              Full-stack developer passionate about gaming, technology and the modern web.
             </p>
             <div className="flex gap-4">
               {socialLinks.map((social) => (
@@ -87,7 +86,7 @@ const Footer: React.FC = () => {
           {/* Contact Info */}
           <div className="space-y-4">
             <h3 className="pixel-text text-sm text-[var(--neon-cyan)] uppercase tracking-wider">
-              Get In Touch
+              Get In Touch - Shoot me an email!
             </h3>
             <div className="space-y-2 text-sm text-[var(--text-secondary)]">
               <p>Available for freelance work</p>
@@ -108,7 +107,7 @@ const Footer: React.FC = () => {
               >
                 <IoHeart className="text-[var(--neon-red)]" />
               </motion.span>
-              and lots of coffee.
+              lots of coffee and a bit of AI.
             </p>
             <div className="flex items-center gap-4 text-xs text-[var(--text-muted)]">
               <span>Powered by Next.js</span>

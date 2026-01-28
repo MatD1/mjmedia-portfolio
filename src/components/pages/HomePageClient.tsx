@@ -51,7 +51,7 @@ export default function HomePageClient({ featuredProjects, latestBlogs }: HomePa
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
         {/* Animated Background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[var(--bg-primary)] via-[var(--bg-secondary)] to-[var(--bg-primary)]">
+        <div className="absolute inset-0 bg-linear-to-br from-(--bg-primary) via-(--bg-secondary) to-(--bg-primary)">
           <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cg%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Cg%20fill%3D%22%2300ffff%22%20fill-opacity%3D%220.05%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2230%22%20r%3D%222%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-20" />
         </div>
 
@@ -80,7 +80,7 @@ export default function HomePageClient({ featuredProjects, latestBlogs }: HomePa
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Full-Stack Developer & Retro Gaming Enthusiast
+              Learning to be a Full-Stack Developer
             </motion.p>
 
             {/* Tagline */}
@@ -90,7 +90,7 @@ export default function HomePageClient({ featuredProjects, latestBlogs }: HomePa
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.6 }}
             >
-              <span className="blink">█</span> Building the future with pixel-perfect precision <span className="blink">█</span>
+              <span className="blink">█</span> Building the future with new technologies <span className="blink">█</span>
             </motion.div>
 
             {/* CTA Buttons */}
@@ -158,7 +158,7 @@ export default function HomePageClient({ featuredProjects, latestBlogs }: HomePa
               Featured <span className="text-[var(--neon-cyan)]">Projects</span>
             </h2>
             <p className="text-[var(--text-secondary)] max-w-2xl mx-auto">
-              A showcase of my latest work, blending modern web technologies with nostalgic retro aesthetics.
+              A showcase of my latest work, blending modern web technologies with modern and retro aesthetics.
             </p>
           </motion.div>
 
@@ -251,7 +251,7 @@ export default function HomePageClient({ featuredProjects, latestBlogs }: HomePa
               Latest <span className="text-[var(--neon-pink)]">Blog Posts</span>
             </h2>
             <p className="text-[var(--text-secondary)] max-w-2xl mx-auto">
-              Thoughts on web development, retro gaming, and the intersection of technology and creativity.
+              Thoughts on web development, gaming, audio engineering and the intersection of technology and creativity.
             </p>
           </motion.div>
 
@@ -359,9 +359,9 @@ export default function HomePageClient({ featuredProjects, latestBlogs }: HomePa
                 <div className="w-16 h-16 bg-[var(--neon-cyan)] rounded-full flex items-center justify-center mx-auto mb-4">
                   <IoCodeSlash className="text-2xl text-[var(--bg-primary)]" />
                 </div>
-                <h3 className="pixel-text text-lg text-glow mb-2">Full-Stack Developer</h3>
+                <h3 className="pixel-text text-lg text-glow mb-2">Learning to be a Full-Stack Developer w/ a degree in Audio Engineering</h3>
                 <p className="text-[var(--text-secondary)] text-sm">
-                  Building modern web applications with React, Next.js, and TypeScript
+                  Building modern web applications and API's with React, Next.js, TypeScript, NustJS, Go and more.
                 </p>
               </motion.div>
 
@@ -375,9 +375,9 @@ export default function HomePageClient({ featuredProjects, latestBlogs }: HomePa
                 <div className="w-16 h-16 bg-[var(--neon-pink)] rounded-full flex items-center justify-center mx-auto mb-4">
                   <IoGameController className="text-2xl text-[var(--bg-primary)]" />
                 </div>
-                <h3 className="pixel-text text-lg text-glow mb-2">Retro Gaming Fan</h3>
+                <h3 className="pixel-text text-lg text-glow mb-2">Gaming Fan</h3>
                 <p className="text-[var(--text-secondary)] text-sm">
-                  Passionate about pixel art, 8-bit aesthetics, and classic gaming
+                  Passionate about new and old games.
                 </p>
               </motion.div>
 
