@@ -22,6 +22,7 @@ export const env = createEnv({
 		UMAMI_API_URL: z.string().url().optional(),
 		UMAMI_API_TOKEN: z.string().optional(),
 		UMAMI_WEBSITE_ID: z.string().optional(),
+		UMAMI_SCRIPT_URL: z.string().url().optional(),
 		ADMIN_EMAILS: z.string().optional(), // comma-separated list of admin emails
 		// Minio/S3 storage (using MINIMO_ prefix as per .env file)
 		MINIMO_URL: z.string().optional(), // Console URL (optional, used for public URLs)
@@ -52,9 +53,12 @@ export const env = createEnv({
 		AUTH_GITHUB_SECRET: process.env.AUTH_GITHUB_SECRET,
 		DATABASE_URL: process.env.DATABASE_URL,
 		NODE_ENV: process.env.NODE_ENV,
-		UMAMI_API_URL: process.env.UMAMI_API_URL,
+		UMAMI_API_URL: process.env.UMAMI_API_URL ?? process.env.NEXT_PUBLIC_UMAMI_API_URL,
 		UMAMI_API_TOKEN: process.env.UMAMI_API_TOKEN,
-		UMAMI_WEBSITE_ID: process.env.UMAMI_WEBSITE_ID,
+		UMAMI_WEBSITE_ID:
+			process.env.UMAMI_WEBSITE_ID ?? process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID,
+		UMAMI_SCRIPT_URL:
+			process.env.UMAMI_SCRIPT_URL ?? process.env.NEXT_PUBLIC_UMAMI_SCRIPT_URL,
 		ADMIN_EMAILS: process.env.ADMIN_EMAILS,
 		MINIMO_URL: process.env.MINIMO_URL,
 		MINIMO_API_URL: process.env.MINIMO_API_URL,

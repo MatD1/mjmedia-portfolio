@@ -12,13 +12,17 @@ import SkipLink from '../ui/SkipLink';
 
 interface LayoutProps {
   children: React.ReactNode;
+  umamiWebsiteId?: string;
+  umamiScriptUrl?: string;
 }
 
-const Layout: React.FC<LayoutProps> = ({ children }) => {
+const Layout: React.FC<LayoutProps> = ({
+  children,
+  umamiWebsiteId,
+  umamiScriptUrl,
+}) => {
   const pathname = usePathname();
   const isAdminRoute = pathname?.startsWith('/admin');
-  const UMAMI_WEBSITE_ID = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID;
-  const UMAMI_SCRIPT_URL = process.env.NEXT_PUBLIC_UMAMI_SCRIPT_URL;
 
   // Admin routes have their own layout
   if (isAdminRoute) {
@@ -42,10 +46,10 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           />
 
           {/* Umami Analytics */}
-          {UMAMI_WEBSITE_ID && UMAMI_SCRIPT_URL ? (
+          {umamiWebsiteId && umamiScriptUrl ? (
             <Script
-              src={UMAMI_SCRIPT_URL}
-              data-website-id={UMAMI_WEBSITE_ID}
+              src={umamiScriptUrl}
+              data-website-id={umamiWebsiteId}
               strategy="afterInteractive"
             />
           ) : null}
@@ -86,10 +90,10 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
         />
 
         {/* Umami Analytics */}
-        {UMAMI_WEBSITE_ID && UMAMI_SCRIPT_URL ? (
+        {umamiWebsiteId && umamiScriptUrl ? (
           <Script
-            src={UMAMI_SCRIPT_URL}
-            data-website-id={UMAMI_WEBSITE_ID}
+            src={umamiScriptUrl}
+            data-website-id={umamiWebsiteId}
             strategy="afterInteractive"
           />
         ) : null}

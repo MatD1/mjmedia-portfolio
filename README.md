@@ -90,9 +90,10 @@ AUTH_URL="http://localhost:3000"  # Required for production deployments
 ADMIN_EMAILS="your-email@example.com,another-admin@example.com"
 
 # Umami Analytics (Optional)
-UMAMI_API_URL="https://your-umami-instance.com/api"
+UMAMI_API_URL="https://your-umami-instance.com" # or "https://your-umami-instance.com/api"
 UMAMI_API_TOKEN="your-umami-api-token"
 UMAMI_WEBSITE_ID="your-umami-website-id"
+UMAMI_SCRIPT_URL="https://your-umami-instance.com/script.js"
 
 # Environment
 NODE_ENV="development"

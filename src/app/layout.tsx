@@ -5,6 +5,7 @@ import { Geist } from "next/font/google";
 
 import { TRPCReactProvider } from "~/trpc/react";
 import Layout from "~/components/layout/Layout";
+import { env } from "~/env.js";
 
 export const metadata: Metadata = {
 	title: "MJ Media - Retro Gaming Portfolio",
@@ -24,7 +25,12 @@ export default function RootLayout({
 		<html lang="en" className={`${geist.variable}`}>
 			<body>
 				<TRPCReactProvider>
-					<Layout>{children}</Layout>
+					<Layout
+						umamiWebsiteId={env.UMAMI_WEBSITE_ID}
+						umamiScriptUrl={env.UMAMI_SCRIPT_URL}
+					>
+						{children}
+					</Layout>
 				</TRPCReactProvider>
 			</body>
 		</html>
