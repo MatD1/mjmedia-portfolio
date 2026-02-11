@@ -19,7 +19,7 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@aws-sdk/client-s3": "^3.946.0",
+		"@aws-sdk/client-s3": "^3.987.0",
 		"@aws-sdk/lib-storage": "^3.946.0",
 		"@hookform/resolvers": "^5.2.2",
 		"@next-auth/prisma-adapter": "^1.0.7",
